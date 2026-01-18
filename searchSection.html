@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .main{
+            display: flex;
+            flex-direction: column;
+            height: 100vh;
+        }
+        .search-section{ 
+            padding: 1rem 1.5rem;
+            border-bottom: 1px solid #e5e5e5;
+        }
+        .search-section-top{
+            gap: 1.5rem;
+            display: flex;
+            align-items: center;
+        }
+        .search-section-top-child1{
+            width: 6rem;
+            border-radius: 0.25rem;
+            height: 2rem;
+            background-color: #d4d4d4;
+        }
+        .search-section-top-child2{
+            border: 1px solid rgb(212 , 212, 212);
+            border-radius: 999px;
+            flex: 1 1 0%;
+            max-width: 42rem;
+            height: 3rem;
+            background-color: #f5f5f5;
+        }
+
+        .search-section-top-child3{
+            flex: 1 1 0%;
+        }
+        .search-section-top-child4{
+            border-radius: 0.25rem;
+            width: 2rem;
+            height: 2rem;
+            background-color: #e5e5e5;
+        }
+        .search-section-top-child5{
+            border-radius: 999px;
+            width: 2rem;
+            height: 2rem;
+            background-color: #e5e5e5;
+        }
+        .search-section-bottom{
+            gap: 1.5rem;
+            display: flex;
+            margin: 1rem 0 0 8rem  ;
+        }
+        .search-section-bottom-child1{
+            border-radius: 0.25rem;
+            height: 1.25rem;
+            background-color: #e5e5e5 ;
+        }   
+        .w16{
+            width: 4rem;
+        }
+        .w14{
+            width: 3.5rem;
+        }
+        .w12{
+            width: 3rem;
+        }
+        .w10{
+            width: 2.5rem;
+        }
+        .black {
+            background-color: black;
+        }
+        .main-content {
+            padding: 1rem 1.5rem;
+            overflow: auto;
+            flex: 1 1 0%;
+        }
+        .search-result-section {
+            max-width: 42rem;
+            margin-left: 8rem;
+        }
+        .search-result-section-top {
+            border-radius: 0.25rem;
+            width: 12rem;
+            height: 1rem;
+            margin-bottom: 1.5rem;
+            margin-bottom: 1.5rem;
+            background-color: #e5e5e5;
+        }
+        .search-result-box{
+            margin-bottom: 2rem;
+        }
+        .search-result-box-child1{
+            border-radius: 0.25rem;
+            width: 16rem;
+            height: 0.75rem;
+            margin-bottom: 0.25rem;
+            background-color: #f5f5f5;
+        }
+        .search-result-box-child2{
+            border-radius: 0.25rem;
+            width: 24rem;
+            height: 1.25rem;
+            margin-bottom: 0.5rem;
+            background-color: #d4d4d4;
+        }
+        .search-result-box-child3{
+            border-radius: 0.25rem;
+            width: 100% ;
+            height: 1rem;
+            margin-bottom: 0.25rem;
+            background-color: #f5f5f5;
+        }
+        .search-result-box-child4{
+            border-radius: 0.25rem;
+            width: 75% ;
+            height: 1rem;
+            margin-bottom: 0.25rem;
+            background-color: #f5f5f5;
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="main">
+        <div class="search-section">
+            <div class="search-section-top">
+                <div class="search-section-top-child1"></div>
+                <div class="search-section-top-child2"></div>
+                <div class="search-section-top-child3"></div>
+                <div class="search-section-top-child4"></div>
+                <div class="search-section-top-child5"></div>
+            </div>
+            <div class="search-section-bottom">
+                <div class="search-section-bottom-child1 w12 black"></div>
+                <div class="search-section-bottom-child1 w16"></div>
+                <div class="search-section-bottom-child1 w14"></div>
+                <div class="search-section-bottom-child1 w12"></div>
+                <div class="search-section-bottom-child1 w10"></div>
+            </div>
+        </div>
+        <div class="main-content">
+            <div class="search-result-section">
+                <div class="search-result-section-top"></div>
+                <div class="search-result-box">
+                    <div class="search-result-box-child1"></div>
+                    <div class="search-result-box-child2"></div>
+                    <div class="search-result-box-child3"></div>
+                    <div class="search-result-box-child4"></div>
+                </div>
+                <div class="search-result-box">
+                    <div class="search-result-box-child1"></div>
+                    <div class="search-result-box-child2"></div>
+                    <div class="search-result-box-child3"></div>
+                    <div class="search-result-box-child4"></div>
+                </div>
+                <div class="search-result-box">
+                    <div class="search-result-box-child1"></div>
+                    <div class="search-result-box-child2"></div>
+                    <div class="search-result-box-child3"></div>
+                    <div class="search-result-box-child4"></div>
+                </div>
+                <div class="search-result-box">
+                    <div class="search-result-box-child1"></div>
+                    <div class="search-result-box-child2"></div>
+                    <div class="search-result-box-child3"></div>
+                    <div class="search-result-box-child4"></div>
+                </div>
+                <div class="search-result-box">
+                    <div class="search-result-box-child1"></div>
+                    <div class="search-result-box-child2"></div>
+                    <div class="search-result-box-child3"></div>
+                    <div class="search-result-box-child4"></div>
+                </div>
+                <div class="search-result-box">
+                    <div class="search-result-box-child1"></div>
+                    <div class="search-result-box-child2"></div>
+                    <div class="search-result-box-child3"></div>
+                    <div class="search-result-box-child4"></div>
+                </div>
+                <div class="search-result-box">
+                    <div class="search-result-box-child1"></div>
+                    <div class="search-result-box-child2"></div>
+                    <div class="search-result-box-child3"></div>
+                    <div class="search-result-box-child4"></div>
+                </div>
+            </div>
+        </div>
+        
+    </div>
+</body>
+</html>

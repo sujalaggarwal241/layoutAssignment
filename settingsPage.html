@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
+        }
+        body{
+            margin: 0;
+        }
+        .screen{
+            height: 100vh;
+            overflow: hidden;
+            flex: 1 1 0%;
+        }
+        .main{
+            display: flex;
+            height: 100%;
+        }
+
+        .left{
+            padding: 1rem;
+            border-right: 1px solid #e5e5e5;
+            display: flex;
+            flex-direction: column;
+            width: 16rem;
+        }
+        .left-1{
+            padding: 0 0.75rem ;
+            border-radius: 0.25rem;
+            display: flex;
+            align-items: center;
+            width: 100%;
+            height: 2.5rem;
+            margin-bottom: 1rem;
+            background-color: #f5f5f5;
+        }
+        .left-11{
+            background-color: #e5e5e5;
+            height: 1rem;
+            border-radius: 0.25rem;
+            flex: 1 1 0%;
+        }
+        .left-2{
+            padding: 0 0.75rem;
+            border-radius: 0.25rem;
+            display: flex;
+            align-items: center;
+            height: 2.5rem;
+        }
+        .left-21 {
+            width: 6rem;
+            height: 1rem;
+            border-radius: 0.25rem;
+            background-color: #e5e5e5;
+        }
+        .gray{
+            background-color: #e5e5e5;
+        }
+        .a3{
+            background-color: #a3a3a3;
+        }
+        .right {
+            display: flex;
+            flex-direction: column;
+            flex: 1 1 0%;
+
+        }
+
+        .right-1{
+            padding: 0 1.5rem;
+            border-bottom: 1px solid #e5e5e5;
+            height: 3.5rem;
+            align-items: center;
+            display: flex;
+        }
+
+        .right-11{
+            width: 6rem;
+            height: 1.5rem;
+            border-radius: 0.25rem;
+            background-color: #d4d4d4 ;
+        }
+        .right-2 {
+            padding: 1.5rem;
+            overflow: auto;
+            flex: 1 1 0%;
+        }
+        .right-21{
+            display: flex;
+            flex-direction: column;
+            max-width: 42rem;
+            gap: 1.5rem;
+        }
+        .right-221{
+            padding-bottom: 1.5rem;
+            border-bottom: 1px solid #e5e5e5;
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+        .right-221-1{
+            width: 8rem;
+            height: 1.25rem;
+            border-radius: 0.25rem;
+            background-color: #d4d4d4 ;
+        }
+        .right-221-2{
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .right-221-21{
+            display: flex;
+            flex-direction: column;
+            gap: 0.25rem;
+            
+            
+        }
+        .right221-211{ 
+            height: 1rem;
+            width: 6rem;
+            border-radius: 0.25rem;
+            background-color: #e5e5e5;
+        }
+
+        .right221-212{
+            height: 0.75rem;
+            width: 12rem;
+            background-color: #f5f5f5;
+            border-radius: 0.25rem;
+        }
+        .right221-22{
+            background-color: #f5f5f5;
+            width: 16rem;
+            height: 2.5rem;
+            border-radius: 0.25rem;
+        }
+        .btn{
+            border-radius: 999px;
+            width: 3rem;
+            height: 1.5rem;
+            background-color: #d4d4d4;
+        }
+        .right-222{
+            display: flex;
+            justify-content: flex-end;
+            gap: 0.75rem;
+        }
+        .right-222-1{
+            width: 6rem;
+            height: 2.5rem;
+            border-radius: 0.25rem;
+            background-color: #e5e5e5;
+        }
+        .black{
+            background-color: black;
+        }
+        .w5 {
+            width: 5rem;
+        }
+        .w7{
+            width: 7rem;
+        }
+        .w8{
+            width: 8rem;
+        }
+        .w10{
+            width: 10rem;
+        }
+        .w14{
+            width: 14rem;
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="screen">
+        <div class="main">
+            <div class="left">
+                <div class="left-1">
+                    <div class="left-11"></div>
+                </div>
+                <div class="left-2 gray">
+                    <div class="left-21 a3"></div>
+                </div>
+                <div class="left-2">
+                    <div class="left-21"></div>
+                </div>
+                <div class="left-2">
+                    <div class="left-21"></div>
+                </div>
+                <div class="left-2">
+                    <div class="left-21"></div>
+                </div>
+                <div class="left-2">
+                    <div class="left-21"></div>
+                </div>
+                <div class="left-2">
+                    <div class="left-21"></div>
+                </div>
+                <div class="left-2">
+                    <div class="left-21"></div>
+                </div>
+                <div class="left-2">
+                    <div class="left-21"></div>
+                </div>
+                <div class="left-2">
+                    <div class="left-21"></div>
+                </div>
+            </div>
+            <div class="right">
+                <div class="right-1">
+                    <div class="right-11"></div>
+                </div>
+                <div class="right-2">
+                    <div class="right-21">
+                        <div class="right-221">
+                            <div class="right-221-1"></div>
+                            <div class="right-221-2">
+                                <div class="right-221-21">
+                                    <div class="right221-211"></div>
+                                    <div class="right221-212"></div>
+                                </div>
+                                <div class="right221-22"></div>
+                            </div>
+                            <div class="right-221-1"></div>
+                            <div class="right-221-2">
+                                <div class="right-221-21">
+                                    <div class="right221-211 w5"></div>
+                                    <div class="right221-212 w10"></div>
+                                </div>
+                                <div class="right221-22"></div>
+                            </div>
+                        </div>
+                        <div class="right-221">
+                            <div class="right-221-1 w7"></div>
+                            <div class="right-221-2">
+                                <div class="right-221-21">
+                                    <div class="right221-211 w8"></div>
+                                    <div class="right221-212 w14"></div>
+                                </div>
+                                <div class="btn"></div>
+                            </div>
+                            <div class="right-221-2">
+                                <div class="right-221-21">
+                                    <div class="right221-211 w7"></div>
+                                    <div class="right221-212"></div>
+                                </div>
+                                <div class="btn black"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="right-222">
+                            <div class="right-222-1"></div>
+                            <div class="right-222-1 black"></div>
+                        </div>
+                    </div>
+                    
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

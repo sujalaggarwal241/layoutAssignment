@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Layout</title>
+
+<style>
+/* reset */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+}
+
+/* screen */
+.screen {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* container */
+.container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+/* ================= HEADER MAIN ================= */
+.header-main {
+  height: 3.5rem;               /* h-14 */
+  border-bottom: 1px solid #e5e5e5;
+  padding: 0 1.5rem;            /* px-6 */
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.header-block-sm {
+  height: 1.5rem;
+  width: 10rem;
+  background: #e5e5e5;
+  border-radius: 0.25rem;
+}
+
+.header-block-md {
+  height: 2rem;
+  width: 8rem;
+  background: #f5f5f5;
+  border-radius: 0.25rem;
+}
+
+.header-block-dark {
+  height: 2rem;
+  width: 6rem;
+  background: #171717;
+  border-radius: 0.25rem;
+}
+
+.header-spacer {
+  flex: 1;
+}
+
+/* ================= HEADER SUB ================= */
+.header-sub {
+  height: 3rem;                 /* h-12 */
+  border-bottom: 1px solid #e5e5e5;
+  padding: 0 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.header-pill {
+  height: 1.75rem;
+  width: 7rem;
+  background: #f5f5f5;
+  border-radius: 9999px;
+}
+
+.header-input {
+  height: 1.75rem;
+  width: 12rem;
+  background: #f5f5f5;
+  border-radius: 0.25rem;
+}
+
+/* ================= CONTENT ================= */
+.content {
+  flex: 1;
+  overflow: auto;
+}
+
+/* table wrapper */
+.table {
+  min-width: 100%;
+}
+
+/* sticky header row */
+.table-head {
+  position: sticky;
+  top: 0;
+  height: 2.5rem;
+  background: #f5f5f5;
+  border-bottom: 1px solid #e5e5e5;
+  padding: 0 1rem;
+  display: flex;
+  align-items: center;
+  z-index: 1;
+}
+
+/* rows */
+.row {
+  height: 3.5rem;
+  padding: 0 1rem;
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid #f5f5f5;
+}
+
+.row:hover {
+  background: #fafafa;
+}
+
+/* cells */
+.cell {
+  height: 1.25rem;
+  background: #e5e5e5;
+  border-radius: 0.25rem;
+  margin-left: 1rem;
+}
+
+.cell:first-child {
+  margin-left: 0;
+}
+
+.cell-light {
+  background: #f5f5f5;
+}
+
+/* width utilities */
+.cell-xs { width: 3rem; }
+.cell-sm { width: 6rem; }
+.cell-md { width: 10rem; }
+.cell-lg { width: 12rem; }
+
+/* row actions */
+.row-actions {
+  margin-left: auto;
+  display: flex;
+  gap: 0.5rem;
+}
+
+.action-btn {
+  height: 1.5rem;
+  width: 1.5rem;
+  background: #e5e5e5;
+  border-radius: 0.25rem;
+}
+
+/* ================= FOOTER ================= */
+.footer {
+  height: 3rem;
+  border-top: 1px solid #e5e5e5;
+  padding: 0 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.footer-info {
+  height: 1.25rem;
+  width: 8rem;
+  background: #e5e5e5;
+  border-radius: 0.25rem;
+}
+
+.footer-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.footer-btn {
+  height: 2rem;
+  width: 2rem;
+  background: #f5f5f5;
+  border-radius: 0.25rem;
+}
+
+.footer-btn.dark {
+  background: #e5e5e5;
+}
+</style>
+</head>
+
+<body>
+<div class="screen">
+  <div class="container">
+
+    <div class="header-main">
+      <div class="header-block-sm"></div>
+      <div class="header-spacer"></div>
+      <div class="header-block-md"></div>
+      <div class="header-block-dark"></div>
+    </div>
+
+    <div class="header-sub">
+      <div class="header-pill"></div>
+      <div class="header-pill"></div>
+      <div class="header-pill"></div>
+      <div class="header-spacer"></div>
+      <div class="header-input"></div>
+    </div>
+
+    <div class="content">
+      <div class="table">
+
+        <div class="table-head">
+          <div class="cell cell-xs"></div>
+          <div class="cell cell-lg"></div>
+          <div class="cell cell-md"></div>
+          <div class="cell cell-sm"></div>
+          <div class="cell cell-sm"></div>
+          <div class="cell cell-sm"></div>
+          <div class="header-spacer"></div>
+          <div class="cell cell-sm"></div>
+        </div>
+
+        <div class="row">
+          <div class="cell cell-xs"></div>
+          <div class="cell cell-lg cell-light"></div>
+          <div class="cell cell-md cell-light"></div>
+          <div class="cell cell-sm cell-light"></div>
+          <div class="cell cell-sm cell-light"></div>
+          <div class="cell cell-sm"></div>
+          <div class="row-actions">
+            <div class="action-btn"></div>
+            <div class="action-btn"></div>
+          </div>
+        </div>
+        <div class="row">
+          <div class="cell cell-xs"></div>
+          <div class="cell cell-lg cell-light"></div>
+          <div class="cell cell-md cell-light"></div>
+          <div class="cell cell-sm cell-light"></div>
+          <div class="cell cell-sm cell-light"></div>
+          <div class="cell cell-sm"></div>
+          <div class="row-actions">
+            <div class="action-btn"></div>
+            <div class="action-btn"></div>
+          </div>
+        </div>
+        <div class="row">
+          <div class="cell cell-xs"></div>
+          <div class="cell cell-lg cell-light"></div>
+          <div class="cell cell-md cell-light"></div>
+          <div class="cell cell-sm cell-light"></div>
+          <div class="cell cell-sm cell-light"></div>
+          <div class="cell cell-sm"></div>
+          <div class="row-actions">
+            <div class="action-btn"></div>
+            <div class="action-btn"></div>
+          </div>
+        </div>
+        <div class="row">
+          <div class="cell cell-xs"></div>
+          <div class="cell cell-lg cell-light"></div>
+          <div class="cell cell-md cell-light"></div>
+          <div class="cell cell-sm cell-light"></div>
+          <div class="cell cell-sm cell-light"></div>
+          <div class="cell cell-sm"></div>
+          <div class="row-actions">
+            <div class="action-btn"></div>
+            <div class="action-btn"></div>
+          </div>
+        </div>
+        <div class="row">
+          <div class="cell cell-xs"></div>
+          <div class="cell cell-lg cell-light"></div>
+          <div class="cell cell-md cell-light"></div>
+          <div class="cell cell-sm cell-light"></div>
+          <div class="cell cell-sm cell-light"></div>
+          <div class="cell cell-sm"></div>
+          <div class="row-actions">
+            <div class="action-btn"></div>
+            <div class="action-btn"></div>
+          </div>
+        </div>
+        <div class="row">
+          <div class="cell cell-xs"></div>
+          <div class="cell cell-lg cell-light"></div>
+          <div class="cell cell-md cell-light"></div>
+          <div class="cell cell-sm cell-light"></div>
+          <div class="cell cell-sm cell-light"></div>
+          <div class="cell cell-sm"></div>
+          <div class="row-actions">
+            <div class="action-btn"></div>
+            <div class="action-btn"></div>
+          </div>
+        </div>
+        <div class="row">
+          <div class="cell cell-xs"></div>
+          <div class="cell cell-lg cell-light"></div>
+          <div class="cell cell-md cell-light"></div>
+          <div class="cell cell-sm cell-light"></div>
+          <div class="cell cell-sm cell-light"></div>
+          <div class="cell cell-sm"></div>
+          <div class="row-actions">
+            <div class="action-btn"></div>
+            <div class="action-btn"></div>
+          </div>
+        </div>
+        <div class="row">
+          <div class="cell cell-xs"></div>
+          <div class="cell cell-lg cell-light"></div>
+          <div class="cell cell-md cell-light"></div>
+          <div class="cell cell-sm cell-light"></div>
+          <div class="cell cell-sm cell-light"></div>
+          <div class="cell cell-sm"></div>
+          <div class="row-actions">
+            <div class="action-btn"></div>
+            <div class="action-btn"></div>
+          </div>
+        </div>
+        <div class="row">
+          <div class="cell cell-xs"></div>
+          <div class="cell cell-lg cell-light"></div>
+          <div class="cell cell-md cell-light"></div>
+          <div class="cell cell-sm cell-light"></div>
+          <div class="cell cell-sm cell-light"></div>
+          <div class="cell cell-sm"></div>
+          <div class="row-actions">
+            <div class="action-btn"></div>
+            <div class="action-btn"></div>
+          </div>
+        </div>
+        <div class="row">
+          <div class="cell cell-xs"></div>
+          <div class="cell cell-lg cell-light"></div>
+          <div class="cell cell-md cell-light"></div>
+          <div class="cell cell-sm cell-light"></div>
+          <div class="cell cell-sm cell-light"></div>
+          <div class="cell cell-sm"></div>
+          <div class="row-actions">
+            <div class="action-btn"></div>
+            <div class="action-btn"></div>
+          </div>
+        </div>
+
+        
+
+      </div>
+    </div>
+
+    <div class="footer">
+      <div class="footer-info"></div>
+      <div class="footer-actions">
+        <div class="footer-btn"></div>
+        <div class="footer-btn dark"></div>
+        <div class="footer-btn"></div>
+        <div class="footer-btn"></div>
+        <div class="footer-btn"></div>
+      </div>
+    </div>
+
+  </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *,
+            *::before,
+            *::after {
+                box-sizing: border-box;
+            }
+            body{
+                margin: 0;
+            }
+            .screen{
+                overflow: hidden;
+                flex: 1 1 0%;
+                height: 100vh;
+            }
+            .main{
+                display: flex;
+                flex-direction: column;
+                height: 100%;
+            }
+
+
+            .navbar {
+                padding: 0 1.5rem;
+                display: flex;
+                align-items: center;
+                height: 3.5rem;
+                gap: 1rem;
+                background-color: #171717;
+            }
+
+            .navbar-1{
+                border-radius: 0.25rem;
+                height: 1.5rem;
+                width: 6rem;
+                background-color: #404040;
+            }
+
+            .navbar-2{
+                border-radius: 0.25rem;
+                width: 4rem;
+                height: 1.5rem;
+                background-color: #262626;
+            }
+            
+            .navbar-4{
+                height: 2rem;
+                width: 2rem;
+                border-radius: 0.25rem;
+                background-color: #404040 ;
+            }
+            .header {
+                padding: 1rem;
+                background-color: #262626;
+            }
+            .header-top{
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+            }
+            .team1{
+                display: flex;
+                align-items: center;
+                gap: 1rem;
+            }
+            .team1-logo {
+                height: 3rem;
+                width: 3rem;
+                border-radius: 0.25rem;
+                background-color: #525252;
+            }
+            .team1-details {
+                display: flex;
+                flex-direction: column;
+                gap: 0.25rem;
+            }
+            .team1-details1{
+                width: 5rem;
+                height: 1.25rem;
+                border-radius: 0.25rem;
+                background-color: #525252;
+            }
+            .team1-details2 {
+               border-radius: 0.25rem;
+               width: 8rem;
+               height: 2rem;
+               background-color: #737373; 
+            }
+            .team2 {
+                flex-direction: row-reverse;
+            }
+            .end{
+                align-self: flex-end;
+            }
+            .score {
+                text-align: center;
+            }
+            .score-top{
+                border-radius: 0.25rem;
+                width: 4rem;
+                height: 1rem;
+                margin-bottom: 0.5rem;
+                margin-left: auto;
+                margin-right: auto;
+                background-color: #525252;
+            }
+            .score-btm {
+                border-radius: 0.25rem;
+                width: 6rem;
+                height: 1.5rem;
+                background-color: #ef44444d;
+            }
+            .header-btm {
+                border-radius: 0.25rem;
+                width: 18rem;
+                height: 1.25rem;
+                margin-top: 1rem;
+                margin-left: auto;
+                margin-right: auto;
+                background-color: #404040;
+            }
+            .content {
+                overflow: auto;
+                flex: 1 1 0%;
+                display: flex;
+            }
+            .content-left {
+                display: flex;
+                padding: 1rem;
+                gap: 1rem;
+                flex-direction: column;
+                flex: 1 1 0%;
+            }
+            .content-left-top {
+                padding-bottom: 0.5rem;
+                border-bottom: 1px solid #e5e5e5;
+                display: flex;
+                gap: 0.5rem;
+            }
+            .content-left-top1{
+                border-radius: 0.25rem;
+                width: 6rem;
+                height: 2rem;
+                background-color: #f5f5f5;
+            }
+            .dark {
+                background-color: #171717;
+            }
+            .content-left-btm {
+                border: 1px solid #e5e5e5;
+                overflow: hidden;
+            }
+            .content-left-btm-box{
+                padding: 0 1rem;
+                align-items: center;
+                display: flex;
+                height: 2.5rem;
+            }
+            .content-left-btm-box1{
+                border-radius: 0.25rem;
+                background-color: #e5e5e5;
+                width: 12rem;
+                height: 1rem;
+            }
+            .content-left-btm-box3{
+                border-radius: 0.25rem;
+                width: 3rem;
+                height: 1rem;
+                background-color: #f5f5f5;
+            }
+            .content-right {
+                padding: 1rem;
+                border-left: 1px solid #e5e5e5;
+                gap: 1rem;
+                display: flex;
+                flex-direction: column;
+                width: 20rem;
+            }
+
+            .content-right-top {
+                width: 6rem;
+                height: 1.5rem;
+                border-radius: 0.25rem;
+                background-color: #e5e5e5;
+            }
+            .flex1 {
+                flex: 1 1 0%;
+            }
+            .ml1{
+                margin-left: 1rem;
+            }
+            .f5 {
+                background-color: #f5f5f5;
+            }
+            .d4 {
+                background-color: #d4d4d4;
+            }
+            .content-right-box {
+                padding: 0.75rem;
+                border-radius: 0.5rem;
+                background-color: #f5f5f5 ;
+            }
+            .content-right-box-top {
+                gap: 0.5rem;
+                align-items: center;
+                display: flex;
+                margin-bottom: 0.5rem;
+            }
+            .content-right-box-top1{
+                border-radius: 0.25rem;
+                width: 3rem;
+                height: 1.25rem;
+                background-color: #d4d4d4;
+            }
+            .content-right-box-top2{
+                height: 1.25rem;
+                width: 1.25rem;
+                background-color: #e5e5e5;
+                border-radius: 0.25rem;
+            }
+            .content-right-box-btm{
+                width: 100%;
+                height: 1rem;
+                background-color: #e5e5e5;
+                border-radius: 0.25rem;
+            }
+
+    </style>
+</head>
+
+<body>
+    <div class="screen">
+        <div class="main">
+            <div class="navbar">
+                <div class="navbar-1"></div>
+                <div class="navbar-2"></div>
+                <div class="navbar-2"></div>
+                <div class="navbar-2"></div>
+                <div class="navbar-2"></div>
+                <div class="navbar-2"></div>
+                <div class="flex1"></div>
+                <div class="navbar-4"></div>
+            </div>
+            <div class="header">
+                <div class="header-top">
+                    <div class="team1">
+                        <div class="team1-logo"></div>
+                        <div class="team1-details">
+                            <div class="team1-details1"></div>
+                            <div class="team1-details2"></div>
+                        </div>
+                    </div>
+                    <div class="score">
+                        <div class="score-top"></div>
+                        <div class="score-btm"></div>
+                    </div>
+                    <div class="team1 team2">
+                        <div class="team1-logo"></div>
+                        <div class="team1-details">
+                            <div class="team1-details1 end"></div>
+                            <div class="team1-details2"></div>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="header-btm">
+                    <div class="header-btm-1"></div>
+                </div>
+            </div>
+            <div class="content">
+                <div class="content-left">
+                    <div class="content-left-top">
+                        <div class="content-left-top1 dark"></div>
+                        <div class="content-left-top1"></div>
+                        <div class="content-left-top1"></div>
+                        <div class="content-left-top1"></div>
+                    </div>
+                    <div class="content-left-btm">
+                        <div class="content-left-btm-box f5">
+                            <div class="content-left-btm-box1 d4 "></div>
+                            <div class="flex1"></div>
+                            <div class="content-left-btm-box3 d4 "></div>
+                            <div class="content-left-btm-box3 d4 ml1 "></div>
+                            <div class="content-left-btm-box3 d4 ml1 "></div>
+                            <div class="content-left-btm-box3 d4 ml1"></div>
+                        </div>
+                        <div class="content-left-btm-box">
+                            <div class="content-left-btm-box1"></div>
+                            <div class="flex1"></div>
+                            <div class="content-left-btm-box3"></div>
+                            <div class="content-left-btm-box3 ml1"></div>
+                            <div class="content-left-btm-box3 ml1 "></div>
+                            <div class="content-left-btm-box3 ml1"></div>
+                        </div>
+                        <div class="content-left-btm-box">
+                            <div class="content-left-btm-box1"></div>
+                            <div class="flex1"></div>
+                            <div class="content-left-btm-box3"></div>
+                            <div class="content-left-btm-box3 ml1"></div>
+                            <div class="content-left-btm-box3 ml1 "></div>
+                            <div class="content-left-btm-box3 ml1"></div>
+                        </div>
+                        <div class="content-left-btm-box">
+                            <div class="content-left-btm-box1"></div>
+                            <div class="flex1"></div>
+                            <div class="content-left-btm-box3"></div>
+                            <div class="content-left-btm-box3 ml1"></div>
+                            <div class="content-left-btm-box3 ml1 "></div>
+                            <div class="content-left-btm-box3 ml1"></div>
+                        </div>
+                        <div class="content-left-btm-box">
+                            <div class="content-left-btm-box1"></div>
+                            <div class="flex1"></div>
+                            <div class="content-left-btm-box3"></div>
+                            <div class="content-left-btm-box3 ml1"></div>
+                            <div class="content-left-btm-box3 ml1 "></div>
+                            <div class="content-left-btm-box3 ml1"></div>
+                        </div>
+                        <div class="content-left-btm-box">
+                            <div class="content-left-btm-box1"></div>
+                            <div class="flex1"></div>
+                            <div class="content-left-btm-box3"></div>
+                            <div class="content-left-btm-box3 ml1"></div>
+                            <div class="content-left-btm-box3 ml1 "></div>
+                            <div class="content-left-btm-box3 ml1"></div>
+                        </div>
+                        <div class="content-left-btm-box">
+                            <div class="content-left-btm-box1"></div>
+                            <div class="flex1"></div>
+                            <div class="content-left-btm-box3"></div>
+                            <div class="content-left-btm-box3 ml1"></div>
+                            <div class="content-left-btm-box3 ml1 "></div>
+                            <div class="content-left-btm-box3 ml1"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="content-right">
+                    <div class="content-right-top"></div>
+                    <div class="content-right-box">
+                        <div class="content-right-box-top">
+                            <div class="content-right-box-top1"></div>
+                            <div class="content-right-box-top2"></div>
+                        </div>
+                        <div class="content-right-box-btm"></div>
+                    </div>
+                    <div class="content-right-box">
+                        <div class="content-right-box-top">
+                            <div class="content-right-box-top1"></div>
+                            <div class="content-right-box-top2"></div>
+                        </div>
+                        <div class="content-right-box-btm"></div>
+                    </div>
+                    <div class="content-right-box">
+                        <div class="content-right-box-top">
+                            <div class="content-right-box-top1"></div>
+                            <div class="content-right-box-top2"></div>
+                        </div>
+                        <div class="content-right-box-btm"></div>
+                    </div>
+                    <div class="content-right-box">
+                        <div class="content-right-box-top">
+                            <div class="content-right-box-top1"></div>
+                            <div class="content-right-box-top2"></div>
+                        </div>
+                        <div class="content-right-box-btm"></div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+    
+</body>
+</html>

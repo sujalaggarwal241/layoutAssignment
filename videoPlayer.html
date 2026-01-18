@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
+        }
+        body{
+            margin: 0;
+        }
+        .screen{
+            overflow: hidden;
+            flex: 1 1 0%;
+        }
+        .main{
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+        }
+        .search-section {
+            padding: 0 1.5rem;
+            gap: 1rem;
+            border-bottom: 1px solid #e5e5e5;
+            align-items: center;
+            height: 3.5rem;
+            display: flex;
+        }
+        .search-section-left {
+            border-radius: 0.25rem;
+            background-color: black;
+            width: 6rem;
+            height: 1.5rem;
+        }
+        .search-bar {
+            border-radius: 999px;
+            flex: 1 1 0% ;
+            height: 2.5rem;
+            margin: 0 auto ;
+            max-width: 36rem;
+            background-color: #f5f5f5;
+        }
+        .box{ 
+            width: 2rem;
+            height: 2rem;
+            border-radius: 0.25rem;
+            background-color: #e5e5e5;
+        }
+        
+
+        .content {
+            padding: 1.5rem;
+            gap: 1.5rem;
+            flex: 1 1 0%;
+            display: flex;
+            overflow: auto;
+        }
+
+        .content-left {
+            display: flex;
+            flex-direction: column;
+            flex: 1 1 0%;
+        }
+        .player {
+            aspect-ratio: 16/9;
+            border-radius: 0.75rem;
+            background-color: #171717;
+        }
+        .player-bottom1{
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem;
+            padding: 1rem 0;
+        }
+        .player-bottom1-top {
+            border-radius: 0.25rem;
+            width: 75%;
+            height: 1.5rem;
+            background-color: #d4d4d4;
+        }
+        .player-bottom1-bottom {
+            gap: 1rem;
+            display: flex;
+            align-items: center;
+        }
+        .player-bottom1-bottom-child1{
+            width: 2.5rem;
+            height: 2.5rem;
+            border-radius: 999px;
+            background-color: #d4d4d4;
+        }
+        .player-bottom1-bottom-child2{
+            gap: 0.25rem;
+            display: flex;
+            flex-direction: column;
+        }
+        .player-bottom1-bottom-child2-1{
+            border-radius: 0.25rem;
+            width: 8rem;
+            height: 1rem;
+            background-color: #e5e5e5;
+        }
+        .player-bottom1-bottom-child2-2{
+            border-radius: 0.25rem;
+            width: 6rem;
+            height: 0.75rem;
+        }
+        .player-bottom1-bottom-child3{
+            border-radius: 999px;
+            width: 7rem;
+            height: 2.25rem;
+            margin-left: 1rem;
+            background-color: black;
+        }
+        .player-bottom1-bottom-child4{
+            gap: 0.5rem;
+            display: flex;
+        }
+        .player-bottom1-bottom-child4-1{
+            border-radius: 999px;
+            height: 2.5rem;
+            width: 6rem;
+            background-color: #e5e5e5;
+        }
+        w5{
+            width: 5rem;
+        }
+        .player-bottom1-bottom-child4-2{
+            width: 2.25rem;
+            height: 2.25rem;
+            background-color: #e5e5e5;
+        }
+        .player-bottom1-bottom-child5{
+            flex: 1 1 0%;
+        }
+        .circle{
+            border-radius: 100%;
+        }
+        .player-bottom2{
+            padding: 1rem;
+            border-radius: 0.75rem;
+            background-color: #e5e5e5;
+        }
+        .player-bottom2-child1{
+            border-radius: 0.25rem;
+            width: 12rem;
+            height: 1rem;
+            margin-bottom: 0.5rem;
+            background-color: #d4d4d4;
+        }
+        .w-full {
+            width: 100%;
+            margin: 0;
+        }
+
+        .content-right {
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem;
+            width: 24rem;
+        }
+        .content-right-box{
+            display: flex;
+            gap: 0.5rem;
+        }
+
+        .content-right-box-left{
+            border-radius: 0.5rem;
+            flex-shrink: 0;
+            width: 10rem;
+            height: 6rem;
+            background-color: #d4d4d4;
+        }
+        .content-right-box-right {
+            display: flex;
+            gap: 0.25rem;
+            flex:1 1 0% ;
+            flex-direction: column;
+        }
+        .content-right-box-right-child1{
+            width: 100%;
+            height: 1rem;
+            border-radius: 0.25rem;
+            background-color: #e5e5e5;
+        }
+        .w75{
+            width: 75%;
+        }
+        .white {
+            background-color: white;
+        }
+
+
+    </style>
+</head>
+<body>
+    <div class="screen">
+        <div class="main">
+            <div class="search-section">
+                <div class="search-section-left"></div>
+                <div class="search-bar"></div>
+                <div class="box"></div>
+                <div class="box"></div>
+                <div class="box circle"></div>
+            </div>
+            <div class="content">
+                <div class="content-left">
+                    <div class="player"></div>
+                    <div class="player-bottom1">
+                        <div class="player-bottom1-top"></div>
+                        <div class="player-bottom1-bottom">
+                            <div class="player-bottom1-bottom-child1"></div>
+                            <div class="player-bottom1-bottom-child2">
+                                <div class="player-bottom1-bottom-child2-1"></div>
+                                <div class="player-bottom1-bottom-child2-2"></div>
+                            </div>
+                            <div class="player-bottom1-bottom-child3"></div>
+                            <div class="player-bottom1-bottom-child5"></div>
+                            <div class="player-bottom1-bottom-child4">
+                                <div class="player-bottom1-bottom-child4-1"></div>
+                                <div class="player-bottom1-bottom-child4-1 w5"></div>
+                                <div class="player-bottom1-bottom-child4-2 circle"></div>
+                            </div>
+                            
+                        </div>
+                    </div>
+                    <div class="player-bottom2">
+                            <div class="player-bottom2-child1"></div>
+                            <div class="player-bottom2-child1 w-full"></div>
+                    </div>
+                </div>
+                <div class="content-right">
+                    <div class="content-right-box">
+                        <div class="content-right-box-left"></div>
+                        <div class="content-right-box-right">
+                            <div class="content-right-box-right-child1"></div>
+                            <div class="content-right-box-right-child1 w75"></div>
+                            <div class="content-right-box-right-child1 white"></div>
+                            <div class="content-right-box-right-child1 white"></div>
+                        </div>
+                    </div>
+                    <div class="content-right-box">
+                        <div class="content-right-box-left"></div>
+                        <div class="content-right-box-right">
+                            <div class="content-right-box-right-child1"></div>
+                            <div class="content-right-box-right-child1 w75"></div>
+                            <div class="content-right-box-right-child1 white"></div>
+                            <div class="content-right-box-right-child1 white"></div>
+                        </div>
+                    </div>
+                    <div class="content-right-box">
+                        <div class="content-right-box-left"></div>
+                        <div class="content-right-box-right">
+                            <div class="content-right-box-right-child1"></div>
+                            <div class="content-right-box-right-child1 w75"></div>
+                            <div class="content-right-box-right-child1 white"></div>
+                            <div class="content-right-box-right-child1 white"></div>
+                        </div>
+                    </div>
+                    <div class="content-right-box">
+                        <div class="content-right-box-left"></div>
+                        <div class="content-right-box-right">
+                            <div class="content-right-box-right-child1"></div>
+                            <div class="content-right-box-right-child1 w75"></div>
+                            <div class="content-right-box-right-child1 white"></div>
+                            <div class="content-right-box-right-child1 white"></div>
+                        </div>
+                    </div>
+                    <div class="content-right-box">
+                        <div class="content-right-box-left"></div>
+                        <div class="content-right-box-right">
+                            <div class="content-right-box-right-child1"></div>
+                            <div class="content-right-box-right-child1 w75"></div>
+                            <div class="content-right-box-right-child1 white"></div>
+                            <div class="content-right-box-right-child1 white"></div>
+                        </div>
+                    </div>
+                    <div class="content-right-box">
+                        <div class="content-right-box-left"></div>
+                        <div class="content-right-box-right">
+                            <div class="content-right-box-right-child1"></div>
+                            <div class="content-right-box-right-child1 w75"></div>
+                            <div class="content-right-box-right-child1 white"></div>
+                            <div class="content-right-box-right-child1 white"></div>
+                        </div>
+                    </div>
+                    <div class="content-right-box">
+                        <div class="content-right-box-left"></div>
+                        <div class="content-right-box-right">
+                            <div class="content-right-box-right-child1"></div>
+                            <div class="content-right-box-right-child1 w75"></div>
+                            <div class="content-right-box-right-child1 white"></div>
+                            <div class="content-right-box-right-child1 white"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+    </div>
+</body>
+</html>
